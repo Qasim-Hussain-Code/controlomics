@@ -24,7 +24,7 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-cloud = ["gunicorn==26.2.0; sys_platform != 'win32'"]
+cloud = ["gunicorn==27.0.1; sys_platform != 'win32'"]
 
 [project.scripts]
 controlomics = "controlomics.cli:main"
